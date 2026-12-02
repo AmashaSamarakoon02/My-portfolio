@@ -1,0 +1,78 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://purl.imsglobal.org/spec/ob/v3p0/extensions.json"
+  ],
+  "id": "urn:uuid:8ec00f0c-df22-49be-bbd2-31ef43103881",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "CAIEP - Certified AI Engineer Professional Level 1",
+  "issuer": {
+    "id": "did:web:credentials.certdirectory.io:issuers:noob-dev",
+    "type": [
+      "Profile"
+    ],
+    "name": "Noob Dev",
+    "url": "https://www.noobdevs.online/",
+    "image": {
+      "id": "https://storage.googleapis.com/credentials-uploads-prod/org-logos/1d38d14c-c803-43e8-877e-7c496b1c32c9/logo-b5f799ef2eeea6ce.png",
+      "type": "Image"
+    }
+  },
+  "validFrom": "2026-05-10T10:20:03.658Z",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://credentials.certdirectory.io/achievements/noob-dev/caiep-certified-ai-engineer-professional-level-1",
+      "type": [
+        "Achievement"
+      ],
+      "name": "CAIEP - Certified AI Engineer Professional Level 1",
+      "description": "The Certified AI Engineer Professional (CAIEP) – Level 1 badge recognizes individuals who have gained a strong foundation in AI engineering. Badge holders have learned core concepts including Large Language Models (LLMs), AI agents, tool calling, and prompt engineering, along with hands-on experience working with frontier models.\n\nThey have also demonstrated the ability to build practical, real-world AI applications and commercial-grade projects using modern AI engineering tools and workflows.",
+      "achievementType": "Achievement",
+      "criteria": {
+        "narrative": "To earn this badge, the candidate must successfully complete all required assignments and build at least one real-world AI application demonstrating practical understanding of LLMs, agents, tool calling, and prompt engineering."
+      },
+      "image": {
+        "id": "https://storage.googleapis.com/credentials-uploads-prod/badges/1d38d14c-c803-43e8-877e-7c496b1c32c9/114356af1aeda134.png",
+        "type": "Image"
+      },
+      "tag": [
+        "AI Engineering Fundamentals",
+        "Large Language Models (LLMs)",
+        "Prompt Engineering",
+        "AI Agents",
+        "Tool Calling / Function Calling",
+        "Working with Frontier Models",
+        "AI Application Development",
+        "Gradio UI",
+        "API Integration",
+        "Problem Solving with AI"
+      ]
+    },
+    "identifier": [
+      {
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$bae07395cb8abb0b5cfaf413a4729b06acb57a083ab48faccc14bfd99d46a237",
+        "identityType": "emailAddress"
+      }
+    ]
+  },
+  "validUntil": "2028-05-09T10:20:03.658Z",
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "cryptosuite": "eddsa-rdfc-2022",
+      "created": "2026-05-10T10:20:03.680Z",
+      "verificationMethod": "did:web:credentials.certdirectory.io:issuers:noob-dev#key-1",
+      "proofPurpose": "assertionMethod",
+      "proofValue": "z3Mk7HKAEgKFXLjt1op8iCQvzwfek2e8KQhrLAZ5yy11p9GiMJDkuLzH4AzpqNTxztXivtNX8tsLpuzZ3rwUfqioQ"
+    }
+  ]
+}

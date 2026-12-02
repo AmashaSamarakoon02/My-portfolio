@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Eye-comfort modern slate & dark chrome palette.
+     --bg: #F8FAFC (soft slate neutral, gentle on the eyes, glare-free)
+     .chrome (header & footer): #0F172A (deep dark slate/navy) */
+  :root {
+    --bg: 248 250 252; /* #F8FAFC soft eye-comfort slate */
+    --card: 255 255 255; /* #FFFFFF clean surfaces */
+    --elevated: 255 255 255;
+    --line: 226 232 240; /* #E2E8F0 soft slate borders */
+    --fg: 15 23 42; /* #0F172A deep slate text */
+    --muted: 71 85 105; /* #475569 slate muted text */
+    --tint: 241 245 249; /* #F1F5F9 alternate section background */
+    --accent: 15 23 42; /* #0F172A navy/slate buttons and highlights */
+    --accent2: 138 99 52; /* #8A6334 readable bronze accent */
+    --sand: 181 138 85; /* #B58A55 bronze highlight */
+    --on-accent: 248 250 252; /* text on accent fills */
+    --danger: 185 28 28;
+    --warn: 154 72 8;
+    color-scheme: light;
+  }
+  .dark {
+    --bg: 15 23 42; /* #0F172A deep eye-friendly dark slate */
+    --card: 23 42 70; /* #172A46 */
+    --elevated: 30 53 87; /* #1E3557 */
+    --tint: 18 31 53; /* #121F35 alternate section background */
+    --line: 42 66 102; /* #2A4266 */
+    --fg: 248 250 252;
+    --muted: 148 163 184; /* #94A3B8 */
+    --accent: 210 169 118; /* #D2A976 */
+    --accent2: 181 138 85; /* #B58A55 */
+    --sand: 181 138 85;
+    --on-accent: 15 23 42;
+    --danger: 252 165 165;
+    --warn: 252 211 77;
+    color-scheme: dark;
+  }
+  /* Header / footer: always dark navy/slate. */
+  .chrome {
+    --bg: 15 23 42; /* #0F172A rich deep dark header/footer */
+    --card: 23 42 70;
+    --elevated: 36 62 99;
+    --line: 30 53 87;
+    --fg: 248 250 252;
+    --muted: 148 163 184;
+    --accent: 210 169 118; /* #D2A976 readable on dark */
+    --accent2: 181 138 85;
+    --sand: 181 138 85;
+    --on-accent: 15 23 42;
+    --danger: 252 165 165;
+    --warn: 252 211 77;
+    color-scheme: dark;
+    color: rgb(var(--fg));
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+    .card.group:hover {
+      translate: none !important;
+    }
+  }
+  body {
+    @apply bg-bg font-sans text-fg antialiased;
+    min-width: 0;
+  }
+  h1,
+  h2 {
+    @apply font-heading tracking-[-0.025em];
+  }
+  h3,
+  h4 {
+    @apply font-heading tracking-[-0.01em];
+  }
+  img,
+  svg,
+  video {
+    max-width: 100%;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent ring-offset-2 ring-offset-bg;
+  }
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .card {
+    @apply rounded-2xl border border-line/80 bg-card/85 shadow-card backdrop-blur-sm;
+    transition: border-color 0.2s, box-shadow 0.2s, translate 0.2s;
+  }
+  /* `translate` (not `transform`) so it works together with framer-motion. */
+  .card.group:hover {
+    @apply border-sand/60;
+    box-shadow: 0 2px 4px rgb(15 23 42 / 0.05), 0 20px 40px -20px rgb(15 23 42 / 0.28);
+    translate: 0 -3px;
+  }
+  .section {
+    @apply py-20 sm:py-24 lg:py-28;
+  }
+  .section-tint {
+    background-color: rgb(var(--tint));
+  }
+  .studio {
+    background: radial-gradient(circle at 50% 35%, #ffffff 0%, #eef1f5 55%, #cfd6df 100%);
+  }
+  .wrap-any {
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+  .eyebrow {
+    @apply font-mono text-xs font-medium uppercase tracking-[0.18em] text-accent2;
+  }
+  .input {
+    @apply w-full min-w-0 rounded-lg border border-line bg-bg px-3 py-2 text-sm text-fg placeholder:text-muted/70 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/30;
+  }
+  .label {
+    @apply mb-1 block text-xs font-medium text-muted;
+  }
+  .grid-bg {
+    background-image: linear-gradient(rgb(var(--line) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--line) / 0.5) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse at top, black 30%, transparent 75%);
+  }
+}

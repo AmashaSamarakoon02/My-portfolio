@@ -1,0 +1,77 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/credentials/v2",
+    "https://purl.imsglobal.org/spec/ob/v3p0/context-3.0.3.json",
+    "https://purl.imsglobal.org/spec/ob/v3p0/extensions.json"
+  ],
+  "id": "urn:uuid:a3efa8b0-ee31-4256-9caa-5f747a5289e7",
+  "type": [
+    "VerifiableCredential",
+    "OpenBadgeCredential"
+  ],
+  "name": "CAIEP - Certified AI Engineer Professional Level 2",
+  "issuer": {
+    "id": "did:web:credentials.certdirectory.io:issuers:noob-dev",
+    "type": [
+      "Profile"
+    ],
+    "name": "Noob Dev",
+    "url": "https://www.noobdevs.online/",
+    "image": {
+      "id": "https://storage.googleapis.com/credentials-uploads-prod/org-logos/1d38d14c-c803-43e8-877e-7c496b1c32c9/logo-b5f799ef2eeea6ce.png",
+      "type": "Image"
+    }
+  },
+  "validFrom": "2026-06-17T03:35:06.827Z",
+  "credentialSubject": {
+    "type": [
+      "AchievementSubject"
+    ],
+    "achievement": {
+      "id": "https://credentials.certdirectory.io/achievements/noob-dev/caiep-certified-ai-engineer-professional-level-2",
+      "type": [
+        "Achievement"
+      ],
+      "name": "CAIEP - Certified AI Engineer Professional Level 2",
+      "description": "The Certified AI Engineer Professional (CAIEP) – Level 2 badge recognizes individuals who have demonstrated advanced expertise in AI engineering by designing and developing production-ready AI systems for real-world business environments. Badge holders have mastered advanced concepts including Retrieval-Augmented Generation (RAG), vector databases, AI agents, tool orchestration, prompt engineering, memory systems, and scalable AI application architecture.\n\nAs part of the certification, candidates are required to build a complete production-level RAG system for a company use case, including data ingestion pipelines, embeddings, retrieval optimization, secure APIs, model integration, evaluation workflows, and deployment-ready infrastructure using modern AI engineering tools and frameworks.\n\nBadge holders have also demonstrated the ability to architect, develop, optimize, and deploy commercial-grade AI solutions capable of operating reliably in real production environments.",
+      "achievementType": "Achievement",
+      "criteria": {
+        "narrative": "To earn this badge, the candidate must successfully complete all required assignments and design, develop, and deploy a complete production-level Retrieval-Augmented Generation (RAG) system for a real-world company use case. The project must demonstrate practical expertise in vector databases, embeddings, retrieval pipelines, AI agents, tool integration, prompt engineering, scalable backend architecture, API integration, evaluation workflows, and deployment-ready AI infrastructure using modern AI engineering frameworks and tools."
+      },
+      "image": {
+        "id": "https://storage.googleapis.com/credentials-uploads-prod/badges/1d38d14c-c803-43e8-877e-7c496b1c32c9/89f3fec7c4fb704a.png",
+        "type": "Image"
+      },
+      "tag": [
+        "Retrieval-Augmented Generation (RAG)",
+        "Vector databases",
+        "Large Language Models (LLMs)",
+        "Prompt Engineering",
+        "Working with Frontier Models",
+        "Gradio UI",
+        "Embedding models and similarity search techniques",
+        "Evaluation techniques for RAG",
+        "Text chunking strategies and embedding optimization"
+      ]
+    },
+    "identifier": [
+      {
+        "type": "IdentityObject",
+        "hashed": true,
+        "identityHash": "sha256$bae07395cb8abb0b5cfaf413a4729b06acb57a083ab48faccc14bfd99d46a237",
+        "identityType": "emailAddress"
+      }
+    ]
+  },
+  "validUntil": "2027-06-17T03:35:06.827Z",
+  "proof": [
+    {
+      "type": "DataIntegrityProof",
+      "cryptosuite": "eddsa-rdfc-2022",
+      "created": "2026-06-17T03:35:06.843Z",
+      "verificationMethod": "did:web:credentials.certdirectory.io:issuers:noob-dev#key-1",
+      "proofPurpose": "assertionMethod",
+      "proofValue": "z3TG5zysLHUZaJCVVik4YfRbvS51QHpsRdofBeeKJWLmSRUWYCytivqVzdH8dPZkAkKPBSQmLjabgkbR49eNzwHZm"
+    }
+  ]
+}
