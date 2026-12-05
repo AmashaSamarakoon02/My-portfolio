@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:35:00.000Z",
+  "updatedAt": "2026-12-05T12:38:00.000Z",
   "profile": {
     "name": "Amasha Samarakoon",
     "title": "",
@@ -245,13 +245,13 @@
         "PostgreSQL"
       ],
       "links": [
-      {
-       "id": "demo-p-dambulu-selenium",
-       "visible": true,
-       "label": "Watch Demo",
-       "url": "https://github.com/user-attachments/assets/c9f738c5-dded-438c-ad4f-7fd15c40a482",
-       "kind": "demo"
-     },
+        {
+          "id": "demo-p-dambulu",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
+          "kind": "demo"
+        },
         {
           "id": "l-d1",
           "visible": true,
@@ -487,7 +487,7 @@
           "id": "demo-p-dambulu-selenium",
           "visible": true,
           "label": "Watch Demo",
-          "url": "PASTE_YOUR_DAMBULU_SELENIUM_VIDEO_URL_HERE",
+          "url": "https://github.com/user-attachments/assets/c9f738c5-dded-438c-ad4f-7fd15c40a482",
           "kind": "demo"
         },
         {
