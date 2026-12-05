@@ -245,11 +245,11 @@
         "PostgreSQL"
       ],
       "links": [
-       {
+      {
        "id": "demo-p-dambulu-selenium",
        "visible": true,
        "label": "Watch Demo",
-       "url": "https://github.com/user-attachments/assets/demo-p-dambulu-selenium",
+       "url": "https://github.com/user-attachments/assets/c9f738c5-dded-438c-ad4f-7fd15c40a482",
        "kind": "demo"
      },
         {
@@ -631,7 +631,7 @@
           "visible": true,
           "bugId": "BUG_001",
           "title": "Infinite scroll loop in Dynamic Catalog Lazy Load",
-          "severity": "Major",
+          "severity": "High",
           "priority": "P1",
           "relatedCase": "TC_008",
           "description": "Scrolling down in Dynamic Catalog -> Lazy Load triggers an endless loop that continuously appends duplicate products without ever reaching the bottom of the page. Expected: lazy loading stops once all available catalog items are loaded. Environment: Windows 11, Chrome Desktop (1920x1080)."
@@ -641,7 +641,7 @@
           "visible": true,
           "bugId": "BUG_003",
           "title": "Checkout process allowed with an empty shopping cart",
-          "severity": "Major",
+          "severity": "High",
           "priority": "P1",
           "relatedCase": "TC_005",
           "description": "Clicking Checkout on an empty cart navigates to the Checkout Information form instead of disabling the button or warning the user. Environment: Windows 11, Chrome Desktop."
