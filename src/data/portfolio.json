@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T09:30:00.000Z",
+  "updatedAt": "2026-12-05T11:30:00.000Z",
   "profile": {
     "name": "Amasha Samarakoon",
     "title": "",
@@ -483,6 +483,13 @@
         "UI Automation"
       ],
       "links": [
+        {
+          "id": "demo-p-dambulu-selenium",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
+          "kind": "demo"
+        },
         {
           "id": "l-ds1",
           "visible": true,
