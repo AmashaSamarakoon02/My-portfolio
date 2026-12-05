@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T01:57:00.000Z",
+  "updatedAt": "2026-12-06T02:11:00.000Z",
   "profile": {
     "name": "Amasha Samarakoon",
     "title": "",
@@ -249,7 +249,7 @@
           "id": "demo-p-dambulu",
           "visible": true,
           "label": "Watch Demo",
-          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
+          "url": "https://github.com/user-attachments/assets/ebbd1b86-7929-492f-b870-f43342d01cef",
           "kind": "demo"
         },
         {
@@ -401,9 +401,9 @@
           "kind": "github"
         }
       ],
-     "thumbnail": "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png",
+      "thumbnail": "/projects/Dambulu-City-Clothing-Shop/Screenshot 2026-12-01 133022.png",
       "screenshots": [
-        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png"
+        "/projects/Dambulu-City-Clothing-Shop/Screenshot 2026-12-01 133022.png"
       ],
       "testDataNote": "",
       "testCases": [],
@@ -411,7 +411,7 @@
     },
     {
       "id": "p-dambulu-pw",
-      "visible": true,
+      "visible": false,
       "title": "Dambulu City Clothing Shop — Playwright TypeScript Suite",
       "subtitle": "UI test suite converted from Selenium · Creator",
       "category": "qa",
@@ -459,11 +459,9 @@
           "kind": "live"
         }
       ],
-      "thumbnail": "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/allure-report.png",
+      "thumbnail": "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png",
       "screenshots": [
-        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/allure-report.png",
-        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/ci-run.png",
-        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/site.png"
+        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png"
       ],
       "testDataNote": "",
       "testCases": [],
