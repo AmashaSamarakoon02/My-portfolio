@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T12:38:00.000Z",
+  "updatedAt": "2026-12-06T01:57:00.000Z",
   "profile": {
     "name": "Amasha Samarakoon",
     "title": "",
@@ -411,7 +411,7 @@
     },
     {
       "id": "p-dambulu-pw",
-      "visible": false,
+      "visible": true,
       "title": "Dambulu City Clothing Shop — Playwright TypeScript Suite",
       "subtitle": "UI test suite converted from Selenium · Creator",
       "category": "qa",
@@ -430,6 +430,13 @@
         "UI Testing"
       ],
       "links": [
+        {
+          "id": "demo-p-dambulu-pw",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://github.com/user-attachments/assets/ebbd1b86-7929-492f-b870-f43342d01cef",
+          "kind": "demo"
+        },
         {
           "id": "l-dpw1",
           "visible": true,
