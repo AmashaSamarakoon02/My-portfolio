@@ -245,13 +245,13 @@
         "PostgreSQL"
       ],
       "links": [
-        {
-          "id": "demo-p-dambulu",
-          "visible": true,
-          "label": "Watch Demo",
-          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
-          "kind": "demo"
-        },
+       {
+       "id": "demo-p-dambulu-selenium",
+       "visible": true,
+       "label": "Watch Demo",
+       "url": "https://github.com/user-attachments/assets/demo-p-dambulu-selenium",
+       "kind": "demo"
+     },
         {
           "id": "l-d1",
           "visible": true,
