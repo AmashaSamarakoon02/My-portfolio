@@ -1,4 +1,512 @@
 {
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-05T09:30:00.000Z",
+  "profile": {
+    "name": "Amasha Samarakoon",
+    "title": "",
+    "availability": "Available for QA Automation & Software Quality Engineering Roles",
+    "showAvailability": true,
+    "bio": "Final-year Information Technology undergraduate who enjoys learning new technologies and solving real problems.",
+    "photo": "/uploads/profile.jpg",
+    "photoAlt": "Portrait of Amasha Samarakoon",
+    "metric": {
+      "text": "152 Playwright UI & API Tests • CI/CD Live",
+      "verified": false
+    },
+    "cv": "",
+    "cvFileName": "Amasha-Samarakoon-CV.pdf",
+    "allureUrl": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/",
+    "linkedinUrl": "https://www.linkedin.com/in/amashasamarakoon269",
+    "githubUrl": "https://github.com/AmashaSamarakoon02",
+    "email": "amashasamarakoon4@gmail.com",
+    "location": "Sri Lanka — Open to Remote / Hybrid / On-site Opportunities"
+  },
+  "copy": {
+    "aboutText": "I'm a final-year B.Sc. (Hons) Industrial Information Technology undergraduate at Uva Wellassa University of Sri Lanka with a strong passion for Software Quality Engineering and Full-Stack Development.\n\nI design and execute structured manual test cases, automated UI & API test suites with Playwright and Selenium (Java + TestNG), and build full-stack web applications with modern frameworks. My flagship QA project, Dambulu City Clothing Shop, pairs a production MERN/PostgreSQL storefront with 152 automated Playwright tests running in GitHub Actions and publishing live Allure reports on every release.\n\nAlongside QA automation, I have hands-on experience building full-stack web systems (React, Node.js, PostgreSQL, Prisma) with team collaboration workflows, as well as applying machine learning, computer vision, and RAG pipelines to real-world systems.",
+    "skillsIntro": "A versatile engineering toolkit: test automation frameworks (Playwright & Selenium), manual QA test design, API and database verification, and full-stack development.",
+    "certificationsIntro": "Verified certifications across Software Quality Assurance, performance testing (JMeter), AI Engineering, Python, and Web Design.",
+    "workIntro": "Real repositories, live test reports, automated test suites and reproducible QA artefacts — evidence over claims.",
+    "testimonialsIntro": "Recommendations from people I have worked with on team projects.",
+    "contactHeadline": "Looking for a detail-oriented QA Automation Intern or Junior QA Engineer? Let's connect.",
+    "contactIntro": "I'm open to QA automation, software quality engineering and full-stack roles — remote, hybrid or on-site."
+  },
+  "skills": [
+    {
+      "id": "cat-automation",
+      "visible": true,
+      "title": "Test Automation & Frameworks",
+      "description": "Maintainable UI and API automation suites built with Playwright, Selenium WebDriver, and robust POM patterns.",
+      "icon": "test",
+      "skills": [
+        {
+          "id": "s-playwright",
+          "visible": true,
+          "name": "Playwright"
+        },
+        {
+          "id": "s-selenium",
+          "visible": true,
+          "name": "Selenium WebDriver"
+        },
+        {
+          "id": "s-ts",
+          "visible": true,
+          "name": "TypeScript"
+        },
+        {
+          "id": "s-js",
+          "visible": true,
+          "name": "JavaScript"
+        },
+        {
+          "id": "s-java",
+          "visible": true,
+          "name": "Java"
+        },
+        {
+          "id": "s-pom",
+          "visible": true,
+          "name": "Page Object Model (POM)"
+        },
+        {
+          "id": "s-testng",
+          "visible": true,
+          "name": "TestNG"
+        },
+        {
+          "id": "s-allure",
+          "visible": true,
+          "name": "Allure Reports"
+        },
+        {
+          "id": "s-jmeter",
+          "visible": true,
+          "name": "Apache JMeter"
+        },
+        {
+          "id": "s-fixtures",
+          "visible": true,
+          "name": "Custom Fixtures"
+        }
+      ]
+    },
+    {
+      "id": "cat-manual",
+      "visible": true,
+      "title": "Manual QA & Test Design",
+      "description": "Structured test design techniques, boundary value analysis, and rigorous defect lifecycle reporting.",
+      "icon": "manual",
+      "skills": [
+        {
+          "id": "s-tcd",
+          "visible": true,
+          "name": "Test Case Design"
+        },
+        {
+          "id": "s-tpd",
+          "visible": true,
+          "name": "Test Plan Design"
+        },
+        {
+          "id": "s-bva",
+          "visible": true,
+          "name": "Boundary Value Analysis"
+        },
+        {
+          "id": "s-ep",
+          "visible": true,
+          "name": "Equivalence Partitioning"
+        },
+        {
+          "id": "s-defect",
+          "visible": true,
+          "name": "Defect Reporting & Bug Lifecycle"
+        },
+        {
+          "id": "s-regression",
+          "visible": true,
+          "name": "Functional & Regression Testing"
+        },
+        {
+          "id": "s-smoke",
+          "visible": true,
+          "name": "Smoke & Sanity Testing"
+        }
+      ]
+    },
+    {
+      "id": "cat-api",
+      "visible": true,
+      "title": "API & Database Verification",
+      "description": "Contract and data-level checks validating REST endpoints, relational databases, and data integrity.",
+      "icon": "api",
+      "skills": [
+        {
+          "id": "s-apirc",
+          "visible": true,
+          "name": "Playwright APIRequestContext"
+        },
+        {
+          "id": "s-postman",
+          "visible": true,
+          "name": "Postman"
+        },
+        {
+          "id": "s-rest",
+          "visible": true,
+          "name": "REST API Testing"
+        },
+        {
+          "id": "s-pg",
+          "visible": true,
+          "name": "PostgreSQL"
+        },
+        {
+          "id": "s-prisma",
+          "visible": true,
+          "name": "Prisma ORM"
+        },
+        {
+          "id": "s-sql",
+          "visible": true,
+          "name": "SQL Validation"
+        }
+      ]
+    },
+    {
+      "id": "cat-cicd",
+      "visible": true,
+      "title": "Development Stack & CI/CD",
+      "description": "Full-stack development stack with modern web frameworks, version control, and CI/CD pipelines.",
+      "icon": "cicd",
+      "skills": [
+        {
+          "id": "s-react",
+          "visible": true,
+          "name": "React"
+        },
+        {
+          "id": "s-node",
+          "visible": true,
+          "name": "Node.js"
+        },
+        {
+          "id": "s-express",
+          "visible": true,
+          "name": "Express"
+        },
+        {
+          "id": "s-tw",
+          "visible": true,
+          "name": "Tailwind CSS"
+        },
+        {
+          "id": "s-gha",
+          "visible": true,
+          "name": "GitHub Actions (CI/CD)"
+        },
+        {
+          "id": "s-git",
+          "visible": true,
+          "name": "Git Workflows"
+        },
+        {
+          "id": "s-github",
+          "visible": true,
+          "name": "GitHub"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "p-dambulu",
+      "visible": true,
+      "title": "Dambulu City Clothing Shop — E2E Playwright Automation Framework",
+      "subtitle": "Flagship QA project · Solo project",
+      "category": "qa",
+      "featured": true,
+      "description": "Production full-stack e-commerce application paired with a standalone Playwright UI and API automation suite, featuring Page Object Model architecture, GitHub Actions CI/CD with masked credentials, and automatically published Allure reporting.",
+      "role": "Solo creator & QA automation engineer",
+      "contributions": [
+        "Designed and built the full-stack e-commerce storefront (React, Node.js, Express, Prisma, PostgreSQL) and deployed it on Vercel.",
+        "Built a Playwright + TypeScript framework with 152 UI and API tests across 16 spec files, using the Page Object Model (10 page objects) and custom fixtures.",
+        "Covered UI journeys (login, register, shop, product, cart, checkout, account, mobile viewport) and API flows (auth, catalog, customer, product contracts).",
+        "Configured GitHub Actions CI/CD with masked credentials that runs the suite and auto-publishes the Allure Report to GitHub Pages."
+      ],
+      "tags": [
+        "Playwright",
+        "TypeScript",
+        "Page Object Model",
+        "Fixtures",
+        "API Testing",
+        "Allure",
+        "GitHub Actions",
+        "PostgreSQL"
+      ],
+      "links": [
+        {
+          "id": "demo-p-dambulu",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
+          "kind": "demo"
+        },
+        {
+          "id": "l-d1",
+          "visible": true,
+          "label": "Live Allure Report",
+          "url": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/",
+          "kind": "report"
+        },
+        {
+          "id": "l-d2",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Playwright",
+          "kind": "github"
+        },
+        {
+          "id": "l-d3",
+          "visible": true,
+          "label": "Live Demo",
+          "url": "https://dambulu-city-clothing-shop.vercel.app",
+          "kind": "live"
+        }
+      ],
+      "thumbnail": "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png",
+      "screenshots": [
+        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/Screenshot 2026-12-01 134351.png"
+      ],
+      "testDataNote": "Sample / demonstration data — illustrates my test-case and defect-report format. These rows are not executed results; see the live Allure report for real runs.",
+      "testCases": [
+        {
+          "id": "tc-1",
+          "visible": true,
+          "caseId": "TC-LOGIN-001",
+          "scenario": "Customer logs in with valid credentials",
+          "preconditions": "Registered customer account exists; user is logged out.",
+          "steps": [
+            "Open /login",
+            "Enter a valid email and password",
+            "Click \"Sign in\""
+          ],
+          "expected": "User is redirected to the home page and the account menu shows the customer name.",
+          "actual": "Redirected to home; account menu shows the customer name.",
+          "status": "Pass"
+        },
+        {
+          "id": "tc-2",
+          "visible": true,
+          "caseId": "TC-LOGIN-004",
+          "scenario": "Login rejects an invalid password",
+          "preconditions": "Registered customer account exists.",
+          "steps": [
+            "Open /login",
+            "Enter a valid email and an incorrect password",
+            "Click \"Sign in\""
+          ],
+          "expected": "An inline error is shown and the user stays on /login.",
+          "actual": "Inline error shown; user remains on /login.",
+          "status": "Pass"
+        },
+        {
+          "id": "tc-3",
+          "visible": true,
+          "caseId": "TC-CART-003",
+          "scenario": "Cart quantity boundary — maximum allowed quantity",
+          "preconditions": "Product in stock with quantity 10; cart is empty.",
+          "steps": [
+            "Open a product details page",
+            "Set quantity to 11 (max + 1)",
+            "Click \"Add to cart\""
+          ],
+          "expected": "Quantity is capped at 10 and a stock message is displayed.",
+          "actual": "Cart accepted quantity 11 without a warning.",
+          "status": "Fail"
+        },
+        {
+          "id": "tc-4",
+          "visible": true,
+          "caseId": "TC-API-PROD-002",
+          "scenario": "GET /api/products returns a valid product contract",
+          "preconditions": "API is reachable; at least one product exists.",
+          "steps": [
+            "Send GET /api/products via APIRequestContext",
+            "Validate status code",
+            "Validate each item has id, name, price (number) and image"
+          ],
+          "expected": "HTTP 200 and every item matches the contract.",
+          "actual": "HTTP 200; all items match the contract.",
+          "status": "Pass"
+        }
+      ],
+      "bugReports": [
+        {
+          "id": "bug-1",
+          "visible": true,
+          "bugId": "BUG-CART-017",
+          "title": "Cart accepts a quantity above available stock",
+          "severity": "High",
+          "priority": "P2",
+          "relatedCase": "TC-CART-003",
+          "description": "Entering a quantity greater than the stock level (11 when stock is 10) is accepted, so the customer can check out an order that cannot be fulfilled. Expected: quantity is capped at the stock level with a visible message. Environment: Chrome 1440px, staging build."
+        }
+      ]
+    },
+    {
+      "id": "p-dambulu-shop",
+      "visible": true,
+      "title": "Dambulu City Clothing Shop — React E-Commerce Website",
+      "subtitle": "Full-stack web app · Solo project",
+      "category": "fullstack",
+      "featured": false,
+      "description": "Online clothing store with product filtering, wishlist, cart, checkout and order tracking, plus an admin portal and a delivery partner view. Built with React and deployed on Vercel.",
+      "role": "Solo creator & full-stack developer",
+      "contributions": [
+        "Built the React storefront: browse and filter products by category, size, colour and price, wishlist, cart, checkout and order tracking.",
+        "Built the admin portal for sales, orders, products, categories, customers and reviews, and the delivery partner order list.",
+        "Built the Node.js and Express backend with Prisma and PostgreSQL, including registration with email verification and password reset."
+      ],
+      "tags": [
+        "React",
+        "Vite",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Vercel"
+      ],
+      "links": [
+        {
+          "id": "demo-p-dambulu-shop",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530600964584538113/",
+          "kind": "demo"
+        },
+        {
+          "id": "l-ds1",
+          "visible": true,
+          "label": "Live Demo",
+          "url": "https://dambulu-city-clothing-shop.vercel.app",
+          "kind": "live"
+        },
+        {
+          "id": "l-ds2",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/Dambulu-City-Clothing-Shop",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/Dambulu-City-Clothing-Shop/Screenshot 2026-12-01 133022.png",
+      "screenshots": [
+        "/projects/Dambulu-City-Clothing-Shop/Screenshot 2026-12-01 133022.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-dambulu-pw",
+      "visible": false,
+      "title": "Dambulu City Clothing Shop — Playwright TypeScript Suite",
+      "subtitle": "UI test suite converted from Selenium · Creator",
+      "category": "qa",
+      "featured": false,
+      "description": "End-to-end UI test automation repository for Dambulu City Clothing Shop, converted from Java Selenium (TestNG) to Playwright and TypeScript with GitHub Actions CI and live Allure reporting.",
+      "role": "QA Automation Engineer",
+      "contributions": [
+        "Migrated 6 automated UI test specs from Java Selenium/TestNG to Playwright & TypeScript (alerts, buttons, dropdown sorting, broken link checks, availability checkboxes, and form inputs).",
+        "Automated Chromium CI execution in GitHub Actions and published live Allure reports to GitHub Pages."
+      ],
+      "tags": [
+        "Playwright",
+        "TypeScript",
+        "Allure Reports",
+        "GitHub Actions",
+        "UI Testing"
+      ],
+      "links": [
+        {
+          "id": "l-dpw1",
+          "visible": true,
+          "label": "Live Allure Report",
+          "url": "https://amashasamarakoon02.github.io/DambuluCityClothingShop_Playwright/",
+          "kind": "report"
+        },
+        {
+          "id": "l-dpw2",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Playwright",
+          "kind": "github"
+        },
+        {
+          "id": "l-dpw3",
+          "visible": true,
+          "label": "Live Demo",
+          "url": "https://dambulu-city-clothing-shop.vercel.app",
+          "kind": "live"
+        }
+      ],
+      "thumbnail": "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/allure-report.png",
+      "screenshots": [
+        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/allure-report.png",
+        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/ci-run.png",
+        "/projects/Dambulu City Clothing Shop — E2E Playwright Automation Framework/site.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-dambulu-selenium",
+      "visible": true,
+      "title": "Dambulu City Clothing Shop — Java Selenium TestNG Suite",
+      "subtitle": "Selenium WebDriver & TestNG · Creator",
+      "category": "qa",
+      "featured": false,
+      "description": "Automated UI test suite built with Java 17, Selenium WebDriver 4.27, TestNG 7.11, and Maven to verify login, order history, shop filtering, sorting, buttons, links, and form interactions on Dambulu City Clothing Shop.",
+      "role": "QA Automation Engineer",
+      "contributions": [
+        "Implemented 6 TestNG test classes (AlertTest, ShopButtonTest, ShopDropDownTest, ShopLinkTest, ShopRadio_CheckBoxTest, ShopTextBoxTest) in Maven.",
+        "Verified element geometry, CSS properties, broken links, dropdown sorting, and alert confirmation flows in Chrome."
+      ],
+      "tags": [
+        "Java 17",
+        "Selenium WebDriver",
+        "TestNG",
+        "Maven",
+        "UI Automation"
+      ],
+      "links": [
+        {
+          "id": "l-ds1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Selenium",
+          "kind": "github"
+        },
+        {
+          "id": "l-ds2",
+          "visible": true,
+          "label": "Live Demo",
+          "url": "https://dambulu-city-clothing-shop.vercel.app",
+          "kind": "live"
+        }
+      ],
+      "thumbnail": "/projects/previews/selenium-testng.png",
+      "screenshots": [
+        "/projects/previews/selenium-testng.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
       "id": "p-swaglabs-qa",
       "visible": true,
       "title": "Swag Labs — Manual & Automated QA Suite",
@@ -132,4 +640,518 @@
           "description": "Clicking Checkout on an empty cart navigates to the Checkout Information form instead of disabling the button or warning the user. Environment: Windows 11, Chrome Desktop."
         }
       ]
+    },
+    {
+      "id": "p-caresync",
+      "visible": true,
+      "title": "CareSync — Smart Healthcare Management System",
+      "subtitle": "Team project · Smart healthcare",
+      "category": "fullstack",
+      "featured": false,
+      "description": "Full-stack healthcare management platform featuring appointment scheduling, telemedicine, biometric authentication, and dynamic accessibility controls.",
+      "role": "Appointment Booking and Scheduling System; Telemedicine and Consultation Operations",
+      "contributions": [
+        "Appointment Booking & Scheduling System: Built doctor availability scheduling, patient booking workflows, and time-slot management.",
+        "Telemedicine & Consultation Operations: Implemented real-time consultation session coordination, doctor-patient communication, and virtual consultation workflows.",
+        "Full-Stack Integration: Contributed across the React frontend and Express/Prisma/PostgreSQL backend in a four-person team repository."
+      ],
+      "tags": [
+        "React",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Socket.IO"
+      ],
+      "links": [
+        {
+          "id": "demo-p-caresync",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.youtube.com/watch?v=mV2LEa8XoaE",
+          "kind": "demo"
+        },
+        {
+          "id": "l-c1",
+          "visible": true,
+          "label": "Frontend Repository",
+          "url": "https://github.com/GehanLiyanage2002/CareSyncFrontend",
+          "kind": "github"
+        },
+        {
+          "id": "l-c2",
+          "visible": true,
+          "label": "Backend Repository",
+          "url": "https://github.com/GehanLiyanage2002/CareSyncBackend",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/CareSync — Smart Healthcare Management System/1793942408955.jfif",
+      "screenshots": [
+        "/projects/CareSync — Smart Healthcare Management System/1793942408955.jfif",
+        "/projects/CareSync — Smart Healthcare Management System/1793942409636.jfif",
+        "/projects/CareSync — Smart Healthcare Management System/1793942633464.jfif"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-hotel",
+      "visible": true,
+      "title": "Hotel Booking Website",
+      "subtitle": "Team project · Collaborative web app",
+      "category": "fullstack",
+      "featured": false,
+      "description": "Collaborative booking web application built by a three-person team using Git branching, pull requests and peer code reviews.",
+      "role": "Team Contributor (User Auth, Core Pages, Dashboard & Hotel Equipment)",
+      "contributions": [
+        "User Registration and Login: Built secure authentication workflows, user registration, and session management.",
+        "Home Page: Developed the responsive landing page showcasing featured accommodations and booking search.",
+        "About Us Page: Designed and created the About Us module highlighting brand information and hotel amenities.",
+        "Dashboard: Implemented user and administrative dashboards for reservation tracking and profile management.",
+        "Hotel Equipment Section: Created the hotel equipment showcase and inventory browsing section.",
+        "Team Collaboration: Worked with feature branches, pull requests, and peer reviews in a three-person team repository."
+      ],
+      "tags": [
+        "Git Branching",
+        "Pull Requests",
+        "Peer Reviews",
+        "Web App"
+      ],
+      "links": [
+        {
+          "id": "demo-p-hotel",
+          "visible": true,
+          "label": "Watch Demo",
+          "url": "https://www.youtube.com/watch?v=FOoI9cQqZI0",
+          "kind": "demo"
+        },
+        {
+          "id": "l-h1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/Pubudugunawardhana/HotelBookingWebsite",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/Hotel Booking Website/1776789272478.jfif",
+      "screenshots": [
+        "/projects/Hotel Booking Website/1776789272478.jfif",
+        "/projects/Hotel Booking Website/1776789277731.jfif"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-waste",
+      "visible": true,
+      "title": "Multi-Category Waste Classification",
+      "subtitle": "Explainable computer vision · Creator",
+      "category": "ai",
+      "featured": false,
+      "description": "Computer vision project for recycling and sorting that compares PyTorch CNN backbones (ResNet-50, EfficientNet-B0, MobileNetV3), evaluates clean-to-real-world domain shift (TrashNet → RealWaste), and explains predictions with Score-CAM heatmaps.",
+      "role": "Creator",
+      "contributions": [
+        "Trained and compared three CNN backbones and analysed model confidence.",
+        "Implemented Score-CAM visual explanations and a classification tool for inspecting predictions."
+      ],
+      "tags": [
+        "Python",
+        "PyTorch",
+        "CNN",
+        "Transfer Learning",
+        "Score-CAM",
+        "Explainable AI"
+      ],
+      "links": [
+        {
+          "id": "l-w1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/Real-World-Multi-Category-Waste-Classification-for-Recycling-and-Sorting",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/Real-World-Multi-Category-Waste-Classification-for-Recycling-and-Sorting/waste-scorecam-bottle.png",
+      "screenshots": [
+        "/projects/Real-World-Multi-Category-Waste-Classification-for-Recycling-and-Sorting/waste-scorecam-bottle.png",
+        "/projects/Real-World-Multi-Category-Waste-Classification-for-Recycling-and-Sorting/waste-scorecam-gui.png",
+        "/projects/Real-World-Multi-Category-Waste-Classification-for-Recycling-and-Sorting/waste-backbone-chart.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-technova",
+      "visible": true,
+      "title": "TechNova RAG Support Assistant",
+      "subtitle": "Retrieval-augmented support assistant · Creator",
+      "category": "ai",
+      "featured": false,
+      "description": "RAG chatbot that answers customer-support questions from a 25-document knowledge base, returning cited answers — or an honest refusal when the context does not cover the question. Includes a 29-question evaluation harness (keyword score, LLM-judge score and retrieval precision).",
+      "role": "Creator",
+      "contributions": [
+        "Built the ingestion → chunking → embedding → ChromaDB retrieval → generation pipeline across four notebooks.",
+        "Designed an evaluation suite to measure answer quality and retrieval precision — treating the chatbot as a system under test."
+      ],
+      "tags": [
+        "Python",
+        "LangChain",
+        "ChromaDB",
+        "HuggingFace Embeddings",
+        "OpenAI",
+        "Gradio",
+        "RAG Evaluation"
+      ],
+      "links": [
+        {
+          "id": "l-t1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/TechNova_RAG_Support_Assistant",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/previews/technova-rag.png",
+      "screenshots": [
+        "/projects/previews/technova-rag.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-finance",
+      "visible": true,
+      "title": "Chat-Based Personal Finance Tracker",
+      "subtitle": "Conversational AI & SQLite · Creator",
+      "category": "ai",
+      "featured": false,
+      "description": "Chat-based personal finance tracker built with Python, Gradio, and SQLite that records income and expenses through natural-language messages and sends automated email finance reports.",
+      "role": "Creator",
+      "contributions": [
+        "Built a Gradio conversational interface for logging salary and expenses naturally.",
+        "Persisted transactions in SQLite and added automated email summary reporting."
+      ],
+      "tags": [
+        "Python",
+        "Gradio",
+        "SQLite",
+        "Jupyter",
+        "SMTP Reporting"
+      ],
+      "links": [
+        {
+          "id": "l-f1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/Chat-Based-Personal-Finance-Tracker",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/previews/finance-tracker.png",
+      "screenshots": [
+        "/projects/previews/finance-tracker.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-fatigue",
+      "visible": true,
+      "title": "Driver Fatigue & Drowsiness Detection System",
+      "subtitle": "Real-time computer vision & rPPG · Creator",
+      "category": "ai",
+      "featured": false,
+      "description": "Real-time driver safety monitoring system combining Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR) facial landmark tracking with non-contact forehead ROI heart-rate (BPM) estimation to trigger instant drowsiness and fatigue alerts.",
+      "role": "Creator",
+      "contributions": [
+        "Implemented real-time EAR (eye closure) and MAR (yawning) detection overlays.",
+        "Added non-contact forehead ROI BPM monitoring with live fatigue and drowsiness alert triggers."
+      ],
+      "tags": [
+        "Python",
+        "OpenCV",
+        "Computer Vision",
+        "EAR / MAR",
+        "rPPG Heart Rate"
+      ],
+      "links": [
+        {
+          "id": "l-df1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/driver_fatigue_system",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "/projects/previews/driver-fatigue.png",
+      "screenshots": [
+        "/projects/previews/driver-fatigue.png"
+      ],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
+    },
+    {
+      "id": "p-icomputers",
+      "visible": false,
+      "featured": false,
+      "title": "i-Computers Storefront",
+      "subtitle": "React learning project",
+      "category": "fullstack",
+      "description": "A frontend storefront exercise built with React and Vite: home, product card, login, register and admin pages.",
+      "role": "Creator",
+      "contributions": [],
+      "tags": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "CSS"
+      ],
+      "links": [
+        {
+          "id": "l-i1",
+          "visible": true,
+          "label": "GitHub Repository",
+          "url": "https://github.com/AmashaSamarakoon02/i-computers-frontend-batch-tweleve",
+          "kind": "github"
+        }
+      ],
+      "thumbnail": "",
+      "screenshots": [],
+      "testDataNote": "",
+      "testCases": [],
+      "bugReports": []
     }
+  ],
+  "certifications": [
+    {
+      "id": "cert-sqa",
+      "visible": true,
+      "title": "Introduction to Software Quality Assurance",
+      "issuer": "Centre for Open & Distance Learning (CODL), University of Moratuwa",
+      "date": "",
+      "category": "QA & Testing",
+      "description": "Participated in the online learning programme in Introduction to Software Quality Assurance conducted by the Department of Computer Science & Engineering, Faculty of Engineering, University of Moratuwa.",
+      "image": "/certificates/Introduction_to_Software_Quality_Assurance_E-Certificate.png",
+      "credentialUrl": "https://open.uom.lk/lms/mod/customcert/verify_certificate.php?code=1gORlG6Zzz&qrcode=1",
+      "pdfUrl": "/certificates/Introduction_to_Software_Quality_Assurance_E-Certificate.pdf",
+      "credentialId": "1gORlG6Zzz"
+    },
+    {
+      "id": "cert-jmeter",
+      "visible": true,
+      "title": "Introduction to JMeter",
+      "issuer": "Simplilearn SkillUP",
+      "date": "2 Dec 2026",
+      "category": "QA & Testing",
+      "description": "Completed the Introduction to JMeter online course covering performance and load testing fundamentals.",
+      "image": "/certificates/Introduction to JMeter.png",
+      "credentialUrl": "https://simpli-web.app.link/e/QDZ52zQby8b",
+      "pdfUrl": "/certificates/Introduction to JMeter.pdf",
+      "credentialId": "11099075"
+    },
+    {
+      "id": "cert-caiep-1",
+      "visible": true,
+      "title": "CAIEP - Certified AI Engineer Professional Level 1",
+      "issuer": "Noob Dev",
+      "date": "1 May 2026",
+      "category": "AI / ML",
+      "description": "Earned the Certified AI Engineer Professional (CAIEP) Level 1 OpenBadge credential covering LLMs, prompt engineering, AI agents, tool calling, frontier models, and Gradio UI application development.",
+      "image": "/certificates/CAIEP - Certified AI Engineer Professional Level 1.png",
+      "credentialUrl": "https://credentials.certdirectory.io/verify/CRD-W7Q8YR5E",
+      "pdfUrl": "",
+      "credentialId": "CRD-W7Q8YR5E"
+    },
+    {
+      "id": "cert-caiep-2",
+      "visible": true,
+      "title": "CAIEP - Certified AI Engineer Professional Level 2",
+      "issuer": "Noob Dev",
+      "date": "11 Jun 2026",
+      "category": "AI / ML",
+      "description": "Earned the Certified AI Engineer Professional (CAIEP) Level 2 OpenBadge credential by designing and building a production-level RAG system with vector databases, embeddings, retrieval optimization, and evaluation workflows.",
+      "image": "/certificates/CAIEP - Certified AI Engineer Professional Level 2.png",
+      "credentialUrl": "https://credentials.certdirectory.io/verify/CRD-38CJAPBT",
+      "pdfUrl": "",
+      "credentialId": "CRD-38CJAPBT"
+    },
+    {
+      "id": "cert-aiml-1",
+      "visible": true,
+      "title": "AI/ML Engineer - Stage 1",
+      "issuer": "SLIIT — Faculty of Computing (CODE)",
+      "date": "21 Nov 2025",
+      "category": "AI / ML",
+      "description": "Completed all requirements of AI/ML Engineer - Stage 1 conducted by the Centre for Open and Distance Education, Faculty of Computing, SLIIT.",
+      "image": "/certificates/AIML Engineer - Stage 1.png",
+      "credentialUrl": "https://code.sliit.org/certificates/kjytcwbaln",
+      "pdfUrl": "/certificates/AIML Engineer - Stage 1.pdf",
+      "credentialId": "kjytcwbaln"
+    },
+    {
+      "id": "cert-aiml-2",
+      "visible": true,
+      "title": "AI/ML Engineer - Stage 2",
+      "issuer": "SLIIT — Faculty of Computing (CODE)",
+      "date": "20 Nov 2026",
+      "category": "AI / ML",
+      "description": "Completed all requirements of AI/ML Engineer - Stage 2 conducted by the Centre for Open and Distance Education, Faculty of Computing, SLIIT.",
+      "image": "/certificates/AIML Engineer - Stage 2.png",
+      "credentialUrl": "https://code.sliit.org/certificates/ffvzr76uz3",
+      "pdfUrl": "/certificates/AIML Engineer - Stage 2.pdf",
+      "credentialId": "ffvzr76uz3"
+    },
+    {
+      "id": "cert-web",
+      "visible": true,
+      "title": "Web Design for Beginners",
+      "issuer": "Centre for Open & Distance Learning (CODL), University of Moratuwa",
+      "date": "",
+      "category": "Web Development",
+      "description": "Participated in the online learning programme in Web Design for Beginners conducted by the Department of Information Technology, Faculty of Information Technology, University of Moratuwa.",
+      "image": "/certificates/Web_Design_for_Beginners_E-Certificate.png",
+      "credentialUrl": "https://open.uom.lk/lms/mod/customcert/verify_certificate.php?code=Grqpir4CBE&qrcode=1",
+      "pdfUrl": "/certificates/Web_Design_for_Beginners_E-Certificate.pdf",
+      "credentialId": "Grqpir4CBE"
+    },
+    {
+      "id": "cert-python",
+      "visible": true,
+      "title": "Python Master Course",
+      "issuer": "EpicLearn Higher Education",
+      "date": "7 Feb 2025",
+      "category": "Programming",
+      "description": "Awarded upon successful completion of the Python Master Course (Sep 2024 – Jan 2025) conducted by EpicLearn Education.",
+      "image": "/certificates/Python Master Course.png",
+      "credentialUrl": "https://verify.epiclearneducation.com/",
+      "pdfUrl": "/certificates/Python Master Course.pdf",
+      "credentialId": "ELC2025046534"
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a-research",
+      "visible": true,
+      "title": "Final-Year Undergraduate Research",
+      "organization": "Uva Wellassa University of Sri Lanka",
+      "period": "2025 – 2026",
+      "status": "ongoing",
+      "description": "Ongoing data-driven renewable-energy planning research.",
+      "highlights": [
+        "Solar power output forecasting",
+        "Regional demand prediction",
+        "Surplus battery sizing",
+        "Explainable AI site selection"
+      ],
+      "link": "",
+      "linkLabel": ""
+    },
+    {
+      "id": "a-cicd",
+      "visible": true,
+      "title": "CI/CD Quality Engineering Milestone",
+      "organization": "Dambulu City Clothing Shop",
+      "period": "",
+      "status": "completed",
+      "description": "Developed an automated GitHub Actions pipeline featuring secret masking and live Allure reporting through GitHub Pages.",
+      "highlights": [],
+      "link": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/",
+      "linkLabel": "View live Allure report"
+    },
+    {
+      "id": "a-degree",
+      "visible": true,
+      "title": "B.Sc. (Hons) in Industrial Information Technology",
+      "organization": "Department of Computer Science and Informatics, Faculty of Applied Sciences, Uva Wellassa University of Sri Lanka",
+      "period": "Final-year undergraduate",
+      "status": "in-progress",
+      "description": "",
+      "highlights": [],
+      "link": "",
+      "linkLabel": ""
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t-1",
+      "visible": false,
+      "name": "Project Collaborator",
+      "role": "Team member",
+      "organization": "CareSync / Hotel Booking Website",
+      "relationship": "Project Collaborator",
+      "quote": "Placeholder — this space is reserved for a genuine recommendation from a project collaborator. Replace it in Edit Mode once a real recommendation is received.",
+      "photo": "",
+      "placeholder": true
+    },
+    {
+      "id": "t-2",
+      "visible": false,
+      "name": "Project Peer",
+      "role": "Peer",
+      "organization": "Software Engineering Collaboration",
+      "relationship": "Project Peer",
+      "quote": "Placeholder — this space is reserved for a genuine recommendation from a project peer. Replace it in Edit Mode once a real recommendation is received.",
+      "photo": "",
+      "placeholder": true
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c-email",
+      "visible": true,
+      "kind": "email",
+      "label": "Email",
+      "value": "amashasamarakoon4@gmail.com",
+      "url": ""
+    },
+    {
+      "id": "c-phone",
+      "visible": true,
+      "kind": "phone",
+      "label": "Phone",
+      "value": "0767287715",
+      "url": ""
+    },
+    {
+      "id": "c-li",
+      "visible": true,
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "value": "linkedin.com/in/amashasamarakoon269",
+      "url": "https://www.linkedin.com/in/amashasamarakoon269"
+    },
+    {
+      "id": "c-gh",
+      "visible": true,
+      "kind": "github",
+      "label": "GitHub",
+      "value": "github.com/AmashaSamarakoon02",
+      "url": "https://github.com/AmashaSamarakoon02"
+    },
+    {
+      "id": "c-qa",
+      "visible": true,
+      "kind": "report",
+      "label": "Live QA Dashboard",
+      "value": "amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop",
+      "url": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/"
+    },
+    {
+      "id": "c-loc",
+      "visible": true,
+      "kind": "location",
+      "label": "Location",
+      "value": "Sri Lanka — Open to Remote / Hybrid / On-site",
+      "url": ""
+    }
+  ]
+}
