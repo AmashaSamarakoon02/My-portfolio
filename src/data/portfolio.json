@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:11:00.000Z",
+  "updatedAt": "2026-12-07T04:11:00.000Z",
   "profile": {
     "name": "Amasha Samarakoon",
     "title": "",
@@ -121,6 +121,16 @@
           "id": "s-defect",
           "visible": true,
           "name": "Defect Reporting & Bug Lifecycle"
+        },
+        {
+          "id": "s-jira",
+          "visible": true,
+          "name": "Jira (Sprint & Defect Tracking)"
+        },
+        {
+          "id": "s-stories",
+          "visible": true,
+          "name": "User Stories & Acceptance Criteria"
         },
         {
           "id": "s-regression",
@@ -351,6 +361,113 @@
           "priority": "P2",
           "relatedCase": "TC-CART-003",
           "description": "Entering a quantity greater than the stock level (11 when stock is 10) is accepted, so the customer can check out an order that cannot be fulfilled. Expected: quantity is capped at the stock level with a visible message. Environment: Chrome 1440px, staging build."
+        }
+      ]
+    },
+    {
+      "id": "p-dambulu-jira",
+      "visible": true,
+      "title": "Dambulu City Clothing Shop — Jira QA & Defect Lifecycle Workflow",
+      "subtitle": "Jira Sprint Board, User Stories & Bug Tracking · Solo project",
+      "category": "qa",
+      "featured": false,
+      "description": "End-to-end Jira Scrum project (DCCS) configured to manage e-commerce requirements, sprint execution, and defect tracking for Dambulu City Clothing Shop. Translates functional requirements into User Stories with testable Acceptance Criteria and tracks reproducible defects (including BUG-CART-017) alongside Playwright and Selenium automation suites.",
+      "role": "Solo creator & QA engineer",
+      "contributions": [
+        "Authored structured User Stories (DCCS-1 to DCCS-3) with verifiable Acceptance Criteria covering product filtering, stock validation, and order history.",
+        "Managed SCRUM Sprint 1 workflow tracking stories and defects across To Do, In Progress, In Review, and Done columns.",
+        "Logged reproducible defect reports (DCCS-4 / BUG-CART-017 and DCCS-5) with environment specs, preconditions, step-by-step reproduction logs, and priority labels."
+      ],
+      "tags": [
+        "Jira",
+        "User Stories",
+        "Acceptance Criteria",
+        "Defect Lifecycle",
+        "Manual QA",
+        "STLC"
+      ],
+      "links": [
+        {
+          "id": "l-dj1",
+          "visible": true,
+          "label": "Live Allure Report",
+          "url": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/",
+          "kind": "report"
+        },
+        {
+          "id": "l-dj2",
+          "visible": true,
+          "label": "Playwright Suite",
+          "url": "https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Playwright",
+          "kind": "github"
+        },
+        {
+          "id": "l-dj3",
+          "visible": true,
+          "label": "Live Target App",
+          "url": "https://dambulu-city-clothing-shop.vercel.app",
+          "kind": "live"
+        }
+      ],
+      "thumbnail": "/projects/jira-dccs/jira-scrum-board.png",
+      "screenshots": [
+        "/projects/jira-dccs/jira-scrum-board.png",
+        "/projects/jira-dccs/jira-bug-dccs4.png",
+        "/projects/jira-dccs/jira-story-dccs1.png"
+      ],
+      "testDataNote": "Jira project artefacts (DCCS) illustrating User Stories, Acceptance Criteria, Sprint Board tracking, and reproducible Defect Reports.",
+      "testCases": [
+        {
+          "id": "jira-tc-1",
+          "visible": true,
+          "caseId": "DCCS-1",
+          "scenario": "User Story: Filter products by category and sort by price",
+          "preconditions": "Customer is on the Dambulu City Clothing Shop catalog page.",
+          "steps": [
+            "Select a specific clothing category filter",
+            "Verify only matching clothing items are displayed",
+            "Apply price sorting (Low to High / High to Low)"
+          ],
+          "expected": "Category filter displays matching items and price sorting updates the grid accurately.",
+          "actual": "Verified against Acceptance Criteria; story moved to Done in SCRUM Sprint 1.",
+          "status": "Pass"
+        },
+        {
+          "id": "jira-tc-2",
+          "visible": true,
+          "caseId": "DCCS-2",
+          "scenario": "User Story: Stock validation when adding or updating cart quantities",
+          "preconditions": "Product has limited stock (e.g., 5 units available).",
+          "steps": [
+            "Navigate to product details page",
+            "Enter quantity exceeding available stock (e.g., 10)",
+            "Click \"Add to Cart\""
+          ],
+          "expected": "System restricts quantity to available stock and displays a validation warning.",
+          "actual": "Excess quantity accepted without validation; linked defect DCCS-4 (BUG-CART-017) logged.",
+          "status": "Fail"
+        }
+      ],
+      "bugReports": [
+        {
+          "id": "jira-bug-1",
+          "visible": true,
+          "bugId": "DCCS-4 (BUG-CART-017)",
+          "title": "Cart allows adding item quantity exceeding available stock limit",
+          "severity": "High",
+          "priority": "P1",
+          "relatedCase": "DCCS-2",
+          "description": "Precondition: Product has 5 units in stock. Steps: 1. Open product details page. 2. Enter quantity 10. 3. Click Add to Cart. Expected: System restricts quantity and displays a stock-limit validation error. Actual: Cart accepts the excess quantity without validation. Environment: Chrome Browser / Web Application."
+        },
+        {
+          "id": "jira-bug-2",
+          "visible": true,
+          "bugId": "DCCS-5",
+          "title": "Empty shopping cart allows proceeding to checkout without validation",
+          "severity": "Medium",
+          "priority": "P2",
+          "relatedCase": "TC-CHECKOUT-001",
+          "description": "Precondition: Shopping cart contains 0 items. Steps: 1. Ensure cart is empty. 2. Navigate to checkout page. Expected: System redirects to cart page or displays an empty-cart warning. Actual: Checkout form loads with zero items. Environment: Chrome Browser / Web Application."
         }
       ]
     },
