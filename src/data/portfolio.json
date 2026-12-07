@@ -388,20 +388,6 @@
       ],
       "links": [
         {
-          "id": "l-dj1",
-          "visible": true,
-          "label": "Live Allure Report",
-          "url": "https://amashasamarakoon02.github.io/Dambulu-City-Clothing-Shop/",
-          "kind": "report"
-        },
-        {
-          "id": "l-dj2",
-          "visible": true,
-          "label": "Playwright Suite",
-          "url": "https://github.com/AmashaSamarakoon02/DambuluCityClothingShop_Playwright",
-          "kind": "github"
-        },
-        {
           "id": "l-dj3",
           "visible": true,
           "label": "Live Target App",
