@@ -456,7 +456,114 @@
           "description": "Precondition: Shopping cart contains 0 items. Steps: 1. Ensure cart is empty. 2. Navigate to checkout page. Expected: System redirects to cart page or displays an empty-cart warning. Actual: Checkout form loads with zero items. Environment: Chrome Browser / Web Application."
         }
       ]
-    },
+    },{
+   "id": "p-stepio-qa",
+   "visible": true,
+   "title": "Stepio.ai — Exploratory, Localization & Responsive QA",
+   "subtitle": "Jira Sprint Board, Multi-Language QA & Bug Reporting · Solo project",
+   "category": "qa",
+   "featured": false,
+   "description": "End-to-end exploratory, edge-case, and Sinhala localization Quality Assurance executed on the Stepio.ai AI video & guide platform. Managed defect tracking in Jira (Stepio AI QA — SAQ Sprint) with reproducible steps, environment specs, and visual evidence covering silent-recording flows and responsive desktop layouts.",
+   "role": "QA Engineer (Exploratory & Localization Testing)",
+   "contributions": [
+     "Executed exploratory and edge-case testing across screen recording, voiceover generation, Sinhala (Sri Lanka) localization, and step-by-step guide workflows.",
+     "Configured a Jira Scrum board (Stepio AI QA) to triage and track reproducible UI/UX and responsive layout defects across sprint columns.",
+     "Logged structured defect reports (SAQ-5 and SAQ-6) with preconditions, step-by-step reproduction logs, severity/priority ratings, and annotated visual evidence."
+   ],
+   "tags": [
+     "Jira",
+     "Exploratory Testing",
+     "Localization QA",
+     "Responsive Testing",
+     "Defect Reporting",
+     "Manual QA"
+   ],
+   "links": [
+     {
+       "id": "l-st1",
+       "visible": true,
+       "label": "Live Target App",
+       "url": "https://stepio.ai",
+       "kind": "live"
+     }
+   ],
+   "thumbnail": "/projects/stepio-qa/stepio-jira-board.png",
+   "screenshots": [
+     "/projects/stepio-qa/stepio-jira-board.png",
+     "/projects/stepio-qa/stepio-saq5-silent.png",
+     "/projects/stepio-qa/stepio-saq6-responsive.png"
+   ],
+   "testDataNote": "Executed exploratory & localization QA artefacts (Stepio AI QA — SAQ) documenting reproducible defects in Jira.",
+   "testCases": [
+     {
+       "id": "st-tc-1",
+       "visible": true,
+       "caseId": "TC-ST-001",
+       "scenario": "Verify Sinhala (Sri Lanka) video translation and guide generation workflow",
+       "preconditions": "User is logged into Stepio.ai with available trial credits.",
+       "steps": [
+         "Upload or record a tutorial video in Stepio.ai",
+         "Select Sinhala (Sri Lanka) as the target translation language",
+         "Verify translated audio, video playback, and generated step-by-step guide"
+       ],
+       "expected": "Video translates into Sinhala accurately and generates synchronized guide content.",
+       "actual": "Sinhala voiceover and guide generated successfully.",
+       "status": "Pass"
+     },
+     {
+       "id": "st-tc-2",
+       "visible": true,
+       "caseId": "TC-ST-002",
+       "scenario": "Verify error handling and recovery UI when recording without microphone audio",
+       "preconditions": "User initiates a browser screen/audio recording with microphone muted or silent.",
+       "steps": [
+         "Start a recording session without speaking",
+         "Stop the recording and inspect the error screen and recovery buttons",
+         "Repeat across recording entry points to verify UI consistency"
+       ],
+       "expected": "Consistent error message and recovery actions are displayed across all silent-recording flows.",
+       "actual": "Inconsistent error titles and recovery actions shown across flows; logged as SAQ-5.",
+       "status": "Fail"
+     },
+     {
+       "id": "st-tc-3",
+       "visible": true,
+       "caseId": "TC-ST-003",
+       "scenario": "Verify responsive layout of header and Details/Translations sidebar on narrower desktop viewports",
+       "preconditions": "User opens a processed video with Original and Sinhala versions.",
+       "steps": [
+         "Open Video Details page in full desktop width",
+         "Resize browser window to half-screen desktop width (~800px)",
+         "Inspect top header bar and right-hand Details/Translations panel"
+       ],
+       "expected": "Header text truncates cleanly without overlapping icons and Details/Translations remain accessible.",
+       "actual": "\"VIDEO DETAILS\" clips into notification bell icon and right sidebar disappears without a toggle; logged as SAQ-6.",
+       "status": "Fail"
+     }
+   ],
+   "bugReports": [
+     {
+       "id": "st-bug-1",
+       "visible": true,
+       "bugId": "SAQ-5",
+       "title": "Inconsistent error screen and recovery options shown for silent recordings without voice",
+       "severity": "Minor",
+       "priority": "Medium",
+       "relatedCase": "TC-ST-002",
+       "description": "Precondition: User records a silent video without microphone audio. Steps: 1. Record and stop a silent clip. 2. Observe error message and action buttons across recording flows. Expected: Consistent error message and recovery options. Actual: Displays \"We couldn't hear any voice\" (Upload anyway / Download file) in one flow vs. \"No voice found in this recording\" (Delete / Record again) in another. Environment: Chrome Desktop / Windows."
+     },
+     {
+       "id": "st-bug-2",
+       "visible": true,
+       "bugId": "SAQ-6",
+       "title": "Responsive layout hides right-hand Details/Translations sidebar without a toggle and clips \"VIDEO DETAILS\" header",
+       "severity": "Medium",
+       "priority": "Medium",
+       "relatedCase": "TC-ST-003",
+       "description": "Precondition: User opens a translated video details page. Steps: 1. Resize desktop Chrome window to half-screen width. 2. Inspect top header bar and right-hand Details/Translations sidebar. Expected: Header truncates cleanly without overlapping icons and translated versions remain accessible. Actual: \"VIDEO DETAILS\" clips into the notification bell icon and the entire right sidebar disappears with no toggle. Environment: Chrome Desktop / Windows."
+     }
+   ]
+ },
     {
       "id": "p-dambulu-shop",
       "visible": true,
@@ -633,7 +740,8 @@
       "contributions": [
         "Authored 12 detailed functional and UI test cases (TC_001–TC_012) covering authentication, catalog navigation, cart operations, and checkout flows.",
         "Logged 4 structured defect reports (BUG_001–BUG_004), identifying a major infinite-scroll loop defect in the Dynamic Catalog Lazy Load feature and whitespace validation issues.",
-        "Automated 6 end-to-end UI tests across 3 TestNG classes (LoginTest, ProductTest, CheckoutTest) using Java 17, Selenium WebDriver, explicit waits, and Maven."
+        "Automated 6 end-to-end UI tests across 3 TestNG classes (LoginTest, ProductTest, CheckoutTest) using Java 17, Selenium WebDriver, explicit waits, and Maven.",
+        "Automated failure screenshot capture on test failures using a custom TestNG ITestListener integrated via testng.xml."
       ],
       "tags": [
         "Java 17",
